@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chat Rooms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="join" class="card">
+    <h1>Join a room</h1>
+    <input id="username" placeholder="Your name" maxlength="30" />
+    <input id="room" placeholder="Room name" maxlength="30" />
+    <button id="joinBtn">Join</button>
+    <p id="error" class="error"></p>
+  </div>
+
+  <div id="chat" class="card hidden">
+    <div class="topbar">
+      <strong id="roomTitle"></strong>
+      <button id="switchBtn" class="link">Switch room</button>
+    </div>
+    <div id="messages"></div>
+    <form id="form">
+      <input id="input" placeholder="Type a message..." autocomplete="off" maxlength="500" />
+      <button>Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
